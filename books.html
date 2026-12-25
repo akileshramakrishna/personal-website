@@ -9,6 +9,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Link to a year's reading reflection, shown under the year heading */
+    .year-reflection {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      margin: -6px 0 24px;
+      transition: color 0.15s;
+    }
+    .year-reflection:hover { color: var(--text); }
+  </style>
 </head>
 <body>
 
@@ -87,6 +101,11 @@
     ];
 
     const GENRE_LABEL = { fiction: 'Fiction', nonfiction: 'Non-fiction' };
+
+    /* Optional per-year reflection post (shows a link under that year's heading) */
+    const REFLECTIONS = {
+      2026: { href: 'books-2026.html', label: 'A Reflection on the Books I read in 2026' },
+    };
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[c]));
     const coverURL = b => b.cover || (b.isbn ? `https://covers.openlibrary.org/b/isbn/${b.isbn}-M.jpg` : null);
 
@@ -148,6 +167,7 @@
         html += `
           <div class="year-block">
             <div class="year-head"><span class="year-head__label">${year}</span><span class="rule"></span></div>
+            ${REFLECTIONS[year] ? `<a class="year-reflection" href="${REFLECTIONS[year].href}">${esc(REFLECTIONS[year].label)} →</a>` : ''}
             ${genreBlock(yearBooks, 'fiction')}
             ${genreBlock(yearBooks, 'nonfiction')}
           </div>`;
