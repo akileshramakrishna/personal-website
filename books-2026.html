@@ -19,6 +19,36 @@
     @media (max-width: 640px) {
       .post__body .lead-xl { font-size: 34px; }
     }
+
+    /* Contents list: previews the pieces and jumps to each section */
+    .post__contents {
+      margin: 28px 0 34px;
+    }
+    .post__contents-title {
+      font-family: var(--serif);
+      font-size: 20px;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    .post__contents ul {
+      margin: 0;
+      padding-left: 22px;
+    }
+    .post__contents li {
+      margin: 6px 0;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+    .post__contents a {
+      color: var(--text);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-decoration-color: rgba(36, 28, 18, 0.28);
+      text-underline-offset: 3px;
+    }
+    .post__contents a:hover { text-decoration-color: var(--text); }
+    /* Breathing room when jumping to a section via its anchor */
+    .post__body [id] { scroll-margin-top: 24px; }
   </style>
 </head>
 <body>
@@ -45,7 +75,20 @@
       <div class="post__body">
         <p>Certain books and authors have left an incredible impression on me this year. Reflecting on what has engrossed and expanded my thinking, I am eager to explore a few themes: reading books that stretch you, following an author’s work as they evolve, and continuing to read across time and place.</p>
 
-        <p><em class="lead-xl">The Master and Margarita</em> by Mikhail Bulgakov stretched and moved me. Similar to the way Dostoevsky’s character’s can leave you awed, his penmanship is equally capable of dragging his protagonists (and the reader) through unimaginable depths (and prolonged bouts) of despair. It is somewhere in this chasm, where you are no longer looking over the edge, but spiraling uncontrollably downwards that something happens.</p>
+        <nav class="post__contents" aria-label="The books in this reflection">
+          <div class="post__contents-title">In this Reflection:</div>
+          <ul>
+            <li><a href="#bulgakov">Mikhail Bulgakov — <em>The Master and Margarita</em></a></li>
+            <li><a href="#burgis">Luke Burgis — <em>Wanting</em>; <em>The One and the Ninety Nine</em></a></li>
+            <li><a href="#postman">Neil Postman — <em>Amusing Ourselves to Death</em></a></li>
+            <li><a href="#dalrymple">Sam Dalrymple — <em>Shattered Lands</em></a></li>
+            <li><a href="#ghosh-shafak">Amitav Ghosh — <em>The Hungry Tide</em></a></li>
+            <li><a href="#ghosh-shafak">Elif Shafak — <em>10 Minutes and 38 Seconds in This Strange World</em></a></li>
+            <li><a href="books.html">Full list of 2026 Books…</a></li>
+          </ul>
+        </nav>
+
+        <p id="bulgakov"><em class="lead-xl">The Master and Margarita</em> by Mikhail Bulgakov stretched and moved me. Similar to the way Dostoevsky’s character’s can leave you awed, his penmanship is equally capable of dragging his protagonists (and the reader) through unimaginable depths (and prolonged bouts) of despair. It is somewhere in this chasm, where you are no longer looking over the edge, but spiraling uncontrollably downwards that something happens.</p>
 
         <p>A humble admiration for the author’s witness and meditation on suffering grows in profundity – but along with it, I may submit, an instinct inside groans to forgo this valley of misery. To simply get to the crux where we can understand why it all happens and what it all means, both for the subjects’ sake and ours.</p>
 
@@ -55,7 +98,7 @@
 
         <p>We are left instead to struggle through the struggle, thumb through the pages of despair, and create. Create meaning, create resistance, create a collective conscious. The Master’s parallel story inside the novel of Pontius Pilate and Yeshua of Judea is ephemeral, poignant, sacred. A subversive narrative washed in the light of a glorious sky, god-fearing humans, valor and beauty.</p>
 
-        <p><span class="lead-xl">Luke Burgis</span> teaches a course called the Foundations of Agency I had the privilege of enrolling in. A six week intensive centered on what it means to build agency in today’s world, the workshop was a return to curiosity driven learning and exploration in community — with small group discussions, reflective probes, and the chance to transmute ideas to action in our own lives.</p>
+        <p id="burgis"><span class="lead-xl">Luke Burgis</span> teaches a course called the Foundations of Agency I had the privilege of enrolling in. A six week intensive centered on what it means to build agency in today’s world, the workshop was a return to curiosity driven learning and exploration in community — with small group discussions, reflective probes, and the chance to transmute ideas to action in our own lives.</p>
 
         <p>Outside of the course – which I highly recommend (you can find more information <a href="https://www.foundationsofagency.com/" target="_blank" rel="noopener">here</a>) – I re-read Luke’s first book, <em>Wanting</em>, on mimetic desire, and his newly published book, <em>The One and the Ninety Nine</em>.</p>
 
@@ -71,17 +114,17 @@
 
         <p><span class="lead-xl">Reading across Time and Place</span> although not a unique insight is certainly something I will continue to be intentional about.</p>
 
-        <p><span class="lead-xl">Neil Postman’s</span> <em>Amusing Ourselves to Death</em> was arresting in the way certain writers have a piercing perception on the systems at play in our world - and the language to go with it. Neil writes from his vantage point in 1986 about how the shift of society from print-based communication, that is disseminating and consuming information via the written word in books, letters and newspapers, to one of visual-based communication via the images broadcast on television and its shows, debates and entertainment marked a debilitating shift in the health of society.</p>
+        <p id="postman"><span class="lead-xl">Neil Postman’s</span> <em>Amusing Ourselves to Death</em> was arresting in the way certain writers have a piercing perception on the systems at play in our world - and the language to go with it. Neil writes from his vantage point in 1986 about how the shift of society from print-based communication, that is disseminating and consuming information via the written word in books, letters and newspapers, to one of visual-based communication via the images broadcast on television and its shows, debates and entertainment marked a debilitating shift in the health of society.</p>
 
         <p>Postman contrasts two storied novels to make a key point. In Orwell’s <em>1984</em> the malevolent power is understood as the state or authority who limits the freedom, autonomy, and progress of society by restricting the books individuals can read, the topics of public discourse. In Huxley’s <em>Brave New World</em>, however, the threat comes not from an external being – but from within us. In a hyper-convenient world, a substance known as soma alleviates pain, worry, any feelings we are not supposed to have. Those who do not partake in the world of highspeed tunnels, pre-destined professional positions and the ability to take this soma are treated as savages.</p>
 
         <p>At the beginning of <em>Amusing Ourselves to Death</em>, Postman explains that for much of history we have always believed the threat to be Orwellian – and for good reason for the authoritative states seen in countless centuries. However, Postman argues, with the advent of the television and its amusing convenience, that the real tyranny is of the Huxleyan order. It’s an incredible read published in 1985 that gives you much to reflect upon on our current state of communication and affairs in 2026.</p>
 
-        <p><span class="lead-xl">Sam Dalrymple’s</span> <em>Shattered Lands</em> has been nothing but fascinating to read. Reading history I suppose is reading across time and I am continually astonished at the amount of South Asian history I am learning about: major fault lines, close-knit ties, and historic periods that I simply knew in name without a semblance of conceptual understanding. The book recounts the forces driving the five partitions of India, beyond the 1947 India-Pakistan Partition alone, to explain how in just a handful of decades, the Indian empire under the British Raj which contained within it the Arabian states, Indian princely states and present-day Pakistan, Burma, Bangladesh, would undergo unforeseeable change forever altering South Asia.</p>
+        <p id="dalrymple"><span class="lead-xl">Sam Dalrymple’s</span> <em>Shattered Lands</em> has been nothing but fascinating to read. Reading history I suppose is reading across time and I am continually astonished at the amount of South Asian history I am learning about: major fault lines, close-knit ties, and historic periods that I simply knew in name without a semblance of conceptual understanding. The book recounts the forces driving the five partitions of India, beyond the 1947 India-Pakistan Partition alone, to explain how in just a handful of decades, the Indian empire under the British Raj which contained within it the Arabian states, Indian princely states and present-day Pakistan, Burma, Bangladesh, would undergo unforeseeable change forever altering South Asia.</p>
 
         <p>It has made me exceedingly more curious as to why certain geographic and geopolitical realities are so, instead of a mere acceptance of the way they are. Reading Dalrymple, you learn about the individual personalities and relationships at the heart of monumental decisions and how the map of South Asia could have looked tremendously different. For example, the Bombay, Madras and Mysore provinces of newly Independent India, in time, would transform into parts of the states of Gujarat and Maharashtra, Tamil Nadu and Karnataka. This ceding of administration across linguistic lines would play some role in holding India’s diverse communities together while East Pakistan’s desire for the official use of Bengali and the then-Pakistani leaders’ denial of this would be fractious for the once dual wing country and remain one of the driving forces for the cause of Bangladeshi independence.</p>
 
-        <p><span class="lead-xl">Amitav Ghosh and Elif Shafak</span> deserve unending praise for their ability to build and invite you into worlds and characters’ inner lives drawing from their own upbringing and heritage. <em>The Hungry Tide</em> by Ghosh is a powerfully moving narrative set in the Sundarbans weaving personal struggle, societal strife and a delicate ecosystem harboring them together while under pressure from a changing climate. <em>10 Minutes and 38 Seconds in This Strange World</em> by Shafak brings you in vignette by vignette through a character’s upbringing in Turkey that it feels like you can smell and taste the spiced goat stew and cardamom coffee on the kitchen table, the aroma wafting through a home, the despair in authoritative families, and the burning rage of those yearning for a future beyond the circumstance they’ve been placed cruelly within.</p>
+        <p id="ghosh-shafak"><span class="lead-xl">Amitav Ghosh and Elif Shafak</span> deserve unending praise for their ability to build and invite you into worlds and characters’ inner lives drawing from their own upbringing and heritage. <em>The Hungry Tide</em> by Ghosh is a powerfully moving narrative set in the Sundarbans weaving personal struggle, societal strife and a delicate ecosystem harboring them together while under pressure from a changing climate. <em>10 Minutes and 38 Seconds in This Strange World</em> by Shafak brings you in vignette by vignette through a character’s upbringing in Turkey that it feels like you can smell and taste the spiced goat stew and cardamom coffee on the kitchen table, the aroma wafting through a home, the despair in authoritative families, and the burning rage of those yearning for a future beyond the circumstance they’ve been placed cruelly within.</p>
       </div>
       <a href="writing.html" class="post__back">← Back to Writing</a>
     </article>
